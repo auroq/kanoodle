@@ -1,0 +1,36 @@
+[board]
+cols = 6
+rows = 4
+cell = "round"
+background = "#1b1b1f"
+hole = "#f4f2ee"
+
+[pieces.t]
+label = "T"
+color = "#7b4fd6"
+shape = ["###", ".#."]
+
+[pieces.l]
+label = "L"
+color = "#f08a24"
+shape = ["#.", "#.", "##"]
+
+[pieces.s]
+label = "S"
+color = "#2fa866"
+shape = [".##", "##."]
+
+[pieces.o]
+label = "O"
+color = "#f2c230"
+shape = ["##", "##"]
+
+[pieces.i]
+label = "I"
+color = "#2f7fc4"
+shape = ["####"]
+
+[pieces.d]
+label = "d"
+color = "#d6456b"
+shape = ["##"]

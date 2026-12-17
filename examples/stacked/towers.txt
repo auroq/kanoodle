@@ -1,0 +1,19 @@
+# small tower
+.
+-
+r.
+rr
+-
+g..
+gb.
+gbb
+
+# open top
+.
+-
+..
+..
+-
+yy.
+y.r
+.rr
